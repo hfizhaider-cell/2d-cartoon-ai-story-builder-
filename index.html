@@ -1,0 +1,1943 @@
+<!DOCTYPE html>
+<html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>React Artifact</title>
+  
+  <style>@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap');
+
+*, ::before, ::after{
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop{
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+/*
+! tailwindcss v3.4.18 | MIT License | https://tailwindcss.com
+*/
+
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  /* 1 */
+  border-width: 0;
+  /* 2 */
+  border-style: solid;
+  /* 2 */
+  border-color: #e5e7eb;
+  /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  -moz-tab-size: 4;
+  /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4;
+  /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* 4 */
+  font-feature-settings: normal;
+  /* 5 */
+  font-variation-settings: normal;
+  /* 6 */
+  -webkit-tap-highlight-color: transparent;
+  /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0;
+  /* 1 */
+  line-height: inherit;
+  /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  border-top-width: 1px;
+  /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  /* 1 */
+  font-feature-settings: normal;
+  /* 2 */
+  font-variation-settings: normal;
+  /* 3 */
+  font-size: 1em;
+  /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0;
+  /* 1 */
+  border-color: inherit;
+  /* 2 */
+  border-collapse: collapse;
+  /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-feature-settings: inherit;
+  /* 1 */
+  font-variation-settings: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  font-weight: inherit;
+  /* 1 */
+  line-height: inherit;
+  /* 1 */
+  letter-spacing: inherit;
+  /* 1 */
+  color: inherit;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  padding: 0;
+  /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button;
+  /* 1 */
+  background-color: transparent;
+  /* 2 */
+  background-image: none;
+  /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+  /* 1 */
+  vertical-align: middle;
+  /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+
+.sr-only{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.static{
+  position: static;
+}
+
+.fixed{
+  position: fixed;
+}
+
+.relative{
+  position: relative;
+}
+
+.inset-0{
+  inset: 0px;
+}
+
+.left-\[-9999px\]{
+  left: -9999px;
+}
+
+.top-0{
+  top: 0px;
+}
+
+.z-50{
+  z-index: 50;
+}
+
+.mx-auto{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mb-2{
+  margin-bottom: 0.5rem;
+}
+
+.mb-4{
+  margin-bottom: 1rem;
+}
+
+.mr-1{
+  margin-right: 0.25rem;
+}
+
+.mr-2{
+  margin-right: 0.5rem;
+}
+
+.mt-1{
+  margin-top: 0.25rem;
+}
+
+.mt-10{
+  margin-top: 2.5rem;
+}
+
+.mt-2{
+  margin-top: 0.5rem;
+}
+
+.mt-2\.5{
+  margin-top: 0.625rem;
+}
+
+.mt-3{
+  margin-top: 0.75rem;
+}
+
+.mt-4{
+  margin-top: 1rem;
+}
+
+.mt-5{
+  margin-top: 1.25rem;
+}
+
+.mt-6{
+  margin-top: 1.5rem;
+}
+
+.mt-8{
+  margin-top: 2rem;
+}
+
+.line-clamp-2{
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.line-clamp-3{
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.block{
+  display: block;
+}
+
+.inline-block{
+  display: inline-block;
+}
+
+.inline{
+  display: inline;
+}
+
+.flex{
+  display: flex;
+}
+
+.table{
+  display: table;
+}
+
+.grid{
+  display: grid;
+}
+
+.h-11{
+  height: 2.75rem;
+}
+
+.h-2{
+  height: 0.5rem;
+}
+
+.h-5{
+  height: 1.25rem;
+}
+
+.h-6{
+  height: 1.5rem;
+}
+
+.h-fit{
+  height: -moz-fit-content;
+  height: fit-content;
+}
+
+.h-px{
+  height: 1px;
+}
+
+.min-h-\[210px\]{
+  min-height: 210px;
+}
+
+.min-h-full{
+  min-height: 100%;
+}
+
+.min-h-screen{
+  min-height: 100vh;
+}
+
+.w-11{
+  width: 2.75rem;
+}
+
+.w-12{
+  width: 3rem;
+}
+
+.w-20{
+  width: 5rem;
+}
+
+.w-5{
+  width: 1.25rem;
+}
+
+.w-6{
+  width: 1.5rem;
+}
+
+.w-full{
+  width: 100%;
+}
+
+.w-px{
+  width: 1px;
+}
+
+.min-w-0{
+  min-width: 0px;
+}
+
+.min-w-\[640px\]{
+  min-width: 640px;
+}
+
+.max-w-3xl{
+  max-width: 48rem;
+}
+
+.max-w-6xl{
+  max-width: 72rem;
+}
+
+.max-w-full{
+  max-width: 100%;
+}
+
+.max-w-lg{
+  max-width: 32rem;
+}
+
+.max-w-xl{
+  max-width: 36rem;
+}
+
+.max-w-xs{
+  max-width: 20rem;
+}
+
+.flex-1{
+  flex: 1 1 0%;
+}
+
+.shrink-0{
+  flex-shrink: 0;
+}
+
+.cursor-pointer{
+  cursor: pointer;
+}
+
+.resize-y{
+  resize: vertical;
+}
+
+.grid-cols-2{
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-cols-4{
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.flex-col{
+  flex-direction: column;
+}
+
+.flex-wrap{
+  flex-wrap: wrap;
+}
+
+.place-items-center{
+  place-items: center;
+}
+
+.items-start{
+  align-items: flex-start;
+}
+
+.items-end{
+  align-items: flex-end;
+}
+
+.items-center{
+  align-items: center;
+}
+
+.justify-center{
+  justify-content: center;
+}
+
+.justify-between{
+  justify-content: space-between;
+}
+
+.gap-2{
+  gap: 0.5rem;
+}
+
+.gap-3{
+  gap: 0.75rem;
+}
+
+.gap-4{
+  gap: 1rem;
+}
+
+.gap-5{
+  gap: 1.25rem;
+}
+
+.gap-6{
+  gap: 1.5rem;
+}
+
+.space-y-2 > :not([hidden]) ~ :not([hidden]){
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}
+
+.space-y-3 > :not([hidden]) ~ :not([hidden]){
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}
+
+.space-y-4 > :not([hidden]) ~ :not([hidden]){
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+
+.overflow-hidden{
+  overflow: hidden;
+}
+
+.overflow-visible{
+  overflow: visible;
+}
+
+.overflow-x-auto{
+  overflow-x: auto;
+}
+
+.overflow-y-auto{
+  overflow-y: auto;
+}
+
+.overflow-x-clip{
+  overflow-x: clip;
+}
+
+.whitespace-pre-wrap{
+  white-space: pre-wrap;
+}
+
+.rounded-2xl{
+  border-radius: 1rem;
+}
+
+.rounded-\[22px\]{
+  border-radius: 22px;
+}
+
+.rounded-\[28px\]{
+  border-radius: 28px;
+}
+
+.rounded-full{
+  border-radius: 9999px;
+}
+
+.rounded-xl{
+  border-radius: 0.75rem;
+}
+
+.rounded-t-\[28px\]{
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+}
+
+.border-2{
+  border-width: 2px;
+}
+
+.border-\[3px\]{
+  border-width: 3px;
+}
+
+.border-b-\[3px\]{
+  border-bottom-width: 3px;
+}
+
+.border-t-2{
+  border-top-width: 2px;
+}
+
+.border-t-\[3px\]{
+  border-top-width: 3px;
+}
+
+.border-dashed{
+  border-style: dashed;
+}
+
+.border-\[\#1E9BF0\]{
+  --tw-border-opacity: 1;
+  border-color: rgb(30 155 240 / var(--tw-border-opacity, 1));
+}
+
+.border-\[\#241A12\]{
+  --tw-border-opacity: 1;
+  border-color: rgb(36 26 18 / var(--tw-border-opacity, 1));
+}
+
+.border-\[\#D92D20\]{
+  --tw-border-opacity: 1;
+  border-color: rgb(217 45 32 / var(--tw-border-opacity, 1));
+}
+
+.border-\[\#EEE\]{
+  --tw-border-opacity: 1;
+  border-color: rgb(238 238 238 / var(--tw-border-opacity, 1));
+}
+
+.border-\[\#FF6B2B\]{
+  --tw-border-opacity: 1;
+  border-color: rgb(255 107 43 / var(--tw-border-opacity, 1));
+}
+
+.bg-\[\#19B46A\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(25 180 106 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#1E9BF0\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 155 240 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#241A12\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(36 26 18 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#BDEBFF\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(189 235 255 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#D92D20\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(217 45 32 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#E9F9F0\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(233 249 240 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#EAF6FF\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(234 246 255 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FF5D8F\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 93 143 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FF6B2B\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 107 43 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FFC93C\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 201 60 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FFC93C\]\/95{
+  background-color: rgb(255 201 60 / 0.95);
+}
+
+.bg-\[\#FFF0B8\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 240 184 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FFF0E6\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 240 230 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FFF0F0\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 240 240 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FFF0F3\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 240 243 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#FFFBEB\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 251 235 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[var\(--paper\)\]{
+  background-color: var(--paper);
+}
+
+.bg-black\/50{
+  background-color: rgb(0 0 0 / 0.5);
+}
+
+.bg-white{
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.bg-white\/60{
+  background-color: rgb(255 255 255 / 0.6);
+}
+
+.p-3{
+  padding: 0.75rem;
+}
+
+.p-4{
+  padding: 1rem;
+}
+
+.p-5{
+  padding: 1.25rem;
+}
+
+.p-6{
+  padding: 1.5rem;
+}
+
+.px-2{
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.px-3{
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.px-4{
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.px-5{
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.px-7{
+  padding-left: 1.75rem;
+  padding-right: 1.75rem;
+}
+
+.py-1{
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.py-2{
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.py-3{
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.py-4{
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.py-7{
+  padding-top: 1.75rem;
+  padding-bottom: 1.75rem;
+}
+
+.pb-16{
+  padding-bottom: 4rem;
+}
+
+.pb-2{
+  padding-bottom: 0.5rem;
+}
+
+.pt-\[max\(1rem\2c var\(--safe-area-inset-top\)\)\]{
+  padding-top: max(1rem,var(--safe-area-inset-top));
+}
+
+.pt-\[var\(--safe-area-inset-top\)\]{
+  padding-top: var(--safe-area-inset-top);
+}
+
+.text-left{
+  text-align: left;
+}
+
+.text-center{
+  text-align: center;
+}
+
+.font-sans{
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.text-2xl{
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.text-3xl{
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+.text-4xl{
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+
+.text-5xl{
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.text-6xl{
+  font-size: 3.75rem;
+  line-height: 1;
+}
+
+.text-\[11px\]{
+  font-size: 11px;
+}
+
+.text-\[13px\]{
+  font-size: 13px;
+}
+
+.text-\[clamp\(1\.4rem\2c 6vw\2c 2\.2rem\)\]{
+  font-size: clamp(1.4rem,6vw,2.2rem);
+}
+
+.text-base{
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.text-lg{
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.text-sm{
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.text-xl{
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.text-xs{
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.font-black{
+  font-weight: 900;
+}
+
+.font-bold{
+  font-weight: 700;
+}
+
+.font-extrabold{
+  font-weight: 800;
+}
+
+.leading-\[1\.25\]{
+  line-height: 1.25;
+}
+
+.leading-relaxed{
+  line-height: 1.625;
+}
+
+.leading-snug{
+  line-height: 1.375;
+}
+
+.leading-tight{
+  line-height: 1.25;
+}
+
+.tracking-tight{
+  letter-spacing: -0.025em;
+}
+
+.text-\[\#12844C\]{
+  --tw-text-opacity: 1;
+  color: rgb(18 132 76 / var(--tw-text-opacity, 1));
+}
+
+.text-\[\#1E9BF0\]{
+  --tw-text-opacity: 1;
+  color: rgb(30 155 240 / var(--tw-text-opacity, 1));
+}
+
+.text-\[\#241A12\]{
+  --tw-text-opacity: 1;
+  color: rgb(36 26 18 / var(--tw-text-opacity, 1));
+}
+
+.text-\[\#5D4E3F\]{
+  --tw-text-opacity: 1;
+  color: rgb(93 78 63 / var(--tw-text-opacity, 1));
+}
+
+.text-\[\#6F6153\]{
+  --tw-text-opacity: 1;
+  color: rgb(111 97 83 / var(--tw-text-opacity, 1));
+}
+
+.text-\[\#D92D20\]{
+  --tw-text-opacity: 1;
+  color: rgb(217 45 32 / var(--tw-text-opacity, 1));
+}
+
+.text-\[\#FF6B2B\]{
+  --tw-text-opacity: 1;
+  color: rgb(255 107 43 / var(--tw-text-opacity, 1));
+}
+
+.text-\[\#FFC93C\]{
+  --tw-text-opacity: 1;
+  color: rgb(255 201 60 / var(--tw-text-opacity, 1));
+}
+
+.text-white{
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.text-white\/80{
+  color: rgb(255 255 255 / 0.8);
+}
+
+.text-white\/90{
+  color: rgb(255 255 255 / 0.9);
+}
+
+.accent-\[\#19B46A\]{
+  accent-color: #19B46A;
+}
+
+.opacity-0{
+  opacity: 0;
+}
+
+.shadow-\[3px_3px_0_\#241A12\]{
+  --tw-shadow: 3px 3px 0 #241A12;
+  --tw-shadow-colored: 3px 3px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-\[4px_4px_0_\#241A12\]{
+  --tw-shadow: 4px 4px 0 #241A12;
+  --tw-shadow-colored: 4px 4px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-\[5px_5px_0_\#241A12\]{
+  --tw-shadow: 5px 5px 0 #241A12;
+  --tw-shadow-colored: 5px 5px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-\[6px_6px_0_\#241A12\]{
+  --tw-shadow: 6px 6px 0 #241A12;
+  --tw-shadow-colored: 6px 6px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-\[8px_8px_0_\#FF6B2B\]{
+  --tw-shadow: 8px 8px 0 #FF6B2B;
+  --tw-shadow-colored: 8px 8px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.outline{
+  outline-style: solid;
+}
+
+.filter{
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.transition{
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.\[overflow-wrap\:anywhere\]{
+  overflow-wrap: anywhere;
+}
+
+.\[word-break\:break-word\]{
+  word-break: break-word;
+}
+
+:root{
+  --paper:#FFF6DE;
+  --surface:#FFFFFF;
+  --sun:#FFC93C;
+  --orange:#FF6B2B;
+  --blue:#1E9BF0;
+  --green:#19B46A;
+  --pink:#FF5D8F;
+  --purple:#7B61FF;
+  --ink:#241A12;
+  --muted:#6F6153;
+  --line:#241A12;
+}
+
+*{
+  box-sizing:border-box
+}
+
+html{
+  scroll-behavior:smooth
+}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Nunito',ui-rounded,system-ui,sans-serif
+}
+
+h1,h2,h3,.display{
+  font-family:'Baloo 2',ui-rounded,system-ui,sans-serif
+}
+
+button,input,select,textarea{
+  font:inherit
+}
+
+button{
+  cursor:pointer
+}
+
+::-moz-selection{
+  background:#FFC93C;
+  color:#241A12
+}
+
+::selection{
+  background:#FFC93C;
+  color:#241A12
+}
+
+.cartoon-card{
+  background:var(--surface);
+  border:3px solid var(--line);
+  border-radius:26px;
+  box-shadow:7px 7px 0 var(--line)
+}
+
+.cartoon-btn{
+  border:3px solid var(--line);
+  border-radius:999px;
+  box-shadow:4px 4px 0 var(--line);
+  transition:.15s ease
+}
+
+.cartoon-btn:active{
+  transform:translate(3px,3px);
+  box-shadow:1px 1px 0 var(--line)
+}
+
+.field{
+  width:100%;
+  border:2.5px solid var(--line);
+  border-radius:14px;
+  background:#FFFBEB;
+  padding:.72rem .85rem;
+  font-weight:800;
+  color:#241A12;
+  outline:none
+}
+
+.field:focus{
+  box-shadow:0 0 0 4px rgba(255,201,60,.55)
+}
+
+.chip{
+  border:2.5px solid var(--line);
+  border-radius:999px;
+  padding:.42rem .72rem;
+  font-weight:900;
+  background:#fff;
+  box-shadow:2px 2px 0 var(--line)
+}
+
+.chip.active{
+  background:var(--sun)
+}
+
+.idea-card{
+  transition:.15s ease
+}
+
+.idea-card:hover{
+  transform:translateY(-3px) rotate(-.4deg)
+}
+
+.no-scrollbar::-webkit-scrollbar{
+  display:none
+}
+
+.no-scrollbar{
+  scrollbar-width:none
+}
+
+.disabled\:cursor-not-allowed:disabled{
+  cursor: not-allowed;
+}
+
+.disabled\:opacity-50:disabled{
+  opacity: 0.5;
+}
+
+@media (min-width: 640px){
+  .sm\:hidden{
+    display: none;
+  }
+
+  .sm\:grid-cols-2{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-3{
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sm\:flex-row{
+    flex-direction: row;
+  }
+
+  .sm\:items-center{
+    align-items: center;
+  }
+
+  .sm\:justify-between{
+    justify-content: space-between;
+  }
+
+  .sm\:rounded-\[28px\]{
+    border-radius: 28px;
+  }
+
+  .sm\:p-4{
+    padding: 1rem;
+  }
+
+  .sm\:p-5{
+    padding: 1.25rem;
+  }
+
+  .sm\:p-6{
+    padding: 1.5rem;
+  }
+
+  .sm\:p-7{
+    padding: 1.75rem;
+  }
+
+  .sm\:p-8{
+    padding: 2rem;
+  }
+
+  .sm\:px-10{
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .sm\:px-6{
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .sm\:py-10{
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .sm\:text-2xl{
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .sm\:text-4xl{
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+
+  .sm\:text-\[15px\]{
+    font-size: 15px;
+  }
+
+  .sm\:text-base{
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .sm\:text-lg{
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+}
+
+@media (min-width: 768px){
+  .md\:grid-cols-2{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px){
+  .lg\:mx-0{
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+
+  .lg\:grid-cols-3{
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .lg\:grid-cols-\[1\.15fr_\.85fr\]{
+    grid-template-columns: 1.15fr .85fr;
+  }
+
+  .lg\:grid-cols-\[1\.35fr_\.65fr\]{
+    grid-template-columns: 1.35fr .65fr;
+  }
+
+  .lg\:grid-cols-\[1fr_\.8fr\]{
+    grid-template-columns: 1fr .8fr;
+  }
+
+  .lg\:justify-start{
+    justify-content: flex-start;
+  }
+
+  .lg\:text-left{
+    text-align: left;
+  }
+}
+
+.tbl{border-collapse:collapse;width:100%;font-size:13px}.tbl th,.tbl td{border:2px solid #241A12;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#FFC93C}
+.pre{white-space:pre-wrap;word-break:break-word;background:#FFF0B8;border:2px solid #241A12;border-radius:16px;padding:12px;font:700 12.5px/1.55 ui-monospace,Menlo,monospace;margin-top:12px;max-height:520px;overflow:auto}
+.scrollx{overflow-x:auto}.okc{color:#12844C;font-weight:900}.badc{color:#D92D20;font-weight:900}[hidden]{display:none!important}</style></head><body><div id="root"><div class="min-h-screen overflow-x-clip bg-[var(--paper)] text-[#241A12] pt-[var(--safe-area-inset-top)]"><header class="overflow-visible border-b-[3px] border-[#241A12] bg-[#FFC93C]/95"><div class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-3 py-4 text-center sm:px-6"><div class="flex min-w-0 flex-wrap items-center justify-center gap-3"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-2xl border-[3px] border-[#241A12] bg-white text-2xl shadow-[3px_3px_0_#241A12]">🎬</span><span aria-hidden="true" class="grid h-6 w-6 shrink-0 place-items-center rounded-full border-2 border-[#241A12] bg-[#FFC93C] text-xs">⭐</span><div class="min-w-0"><p class="text-[13px] font-black leading-tight [overflow-wrap:anywhere] sm:text-[15px]">Haider Cartoon Studio - Prompt Builder</p><p class="text-xs font-bold text-[#5D4E3F] [overflow-wrap:anywhere]">Haider Parwaz ka Cartoon Prompt Builder</p></div></div><h1 class="w-full px-3 py-2 text-center text-[clamp(1.4rem,6vw,2.2rem)] font-extrabold leading-[1.25] tracking-tight [overflow-wrap:anywhere] [word-break:break-word]">Cartoon Video Prompt Builder - <span class="inline-block max-w-full rounded-2xl bg-[#1E9BF0] px-3 text-white shadow-[5px_5px_0_#241A12] [overflow-wrap:anywhere] [word-break:break-word]">Free AI Prompt</span> Generator</h1><div class="static mt-2.5 flex flex-wrap justify-center gap-2"><span class="rounded-full border-2 border-[#241A12] bg-white px-3 py-1 text-xs font-black">FREE • Unlimited</span><span id="hs" class="rounded-full border-2 border-[#241A12] bg-white px-3 py-1 text-xs font-black">📂 Saved Prompts: 0</span><a href="#premium" class="cartoon-btn bg-[#FF5D8F] px-4 py-2 text-sm font-black text-white">Premium ⭐</a></div></div></header><main class="mx-auto max-w-6xl px-4 pb-16 sm:px-6"><div class="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border-[3px] border-[#241A12] bg-white px-4 py-3 text-sm font-black shadow-[3px_3px_0_#241A12]"><span id="gb" class="[overflow-wrap:anywhere]">Aaj ki Generations: 0</span><span id="sb" class="rounded-full bg-[#FFF0B8] px-3 py-1 text-xs">📂 Saved Prompts: 0 • Is session ke liye</span></div><section class="grid items-center gap-6 py-7 sm:py-10 lg:grid-cols-[1.15fr_.85fr]"><div class="text-center lg:text-left"><p class="mx-auto max-w-xl text-base font-bold leading-relaxed text-[#5D4E3F] sm:text-lg lg:mx-0">Setup chuno, script likho, aur ek click mein Character Bible + har clip ka Master Prompt pao. Copy karo, apne AI tool mein paste karo, video banao.</p><div class="mt-6 flex flex-wrap justify-center gap-3 lg:justify-start"><a href="#setup" class="cartoon-btn bg-[#FF6B2B] px-5 py-3 font-black text-white">Shuru Karo ✨</a><button id="ideas1" class="cartoon-btn bg-white px-5 py-3 font-black">12 Kahani Ideas Dekho</button></div><div class="mt-6 flex flex-wrap justify-center gap-2 text-xs font-black lg:justify-start"><span class="rounded-full bg-white px-3 py-2">🎞️ Veo • Kling • Runway</span><span class="rounded-full bg-white px-3 py-2">⏱️ 5s–15s clips</span><span class="rounded-full bg-white px-3 py-2">🗣️ Hindi • Hinglish • Urdu</span></div></div><div class="cartoon-card relative overflow-hidden bg-[#BDEBFF] p-5"><div class="flex justify-between"><span class="text-5xl">🌤️</span><span class="rounded-full bg-[#FFC93C] px-3 py-1 text-xs font-black">CLIP 1 of 4</span></div><div class="mt-10 flex items-end justify-center gap-3 text-center"><div><div class="text-6xl">🧒</div><p class="mt-1 rounded-full bg-white px-2 py-1 text-[11px] font-black">CHHOTU</p></div><div class="pb-2 text-4xl">💬</div><div><div class="text-6xl">👧</div><p class="mt-1 rounded-full bg-white px-2 py-1 text-[11px] font-black">MEERA</p></div></div><div class="mx-auto mt-4 max-w-xs rounded-2xl border-2 border-[#241A12] bg-white p-3 text-center text-sm font-black">“Cycle nahi chalegi, toh dimaag chalega!”</div><p class="mt-4 text-center text-xs font-bold text-[#5D4E3F]">Character look locked • Dialogue timed • Negative block ready</p></div></section><section id="ai-story-studio" class="cartoon-card mt-6 border-[3px] border-[#241A12] bg-[#EAF7FF] p-5 sm:p-7"><div class="flex flex-wrap items-center justify-between gap-3"><div><p class="font-black text-[#1E9BF0]">✨ NEW • AI STORY STUDIO</p><h2 class="mt-1 text-3xl font-extrabold">AI se apni kahani likhwao</h2><p class="mt-2 text-sm font-bold text-[#5D4E3F]">Sirf idea do — AI poori original kahani banayega. Phir ek click mein purane Prompt Builder mein bhejo.</p></div><span class="rounded-full border-2 border-[#241A12] bg-white px-3 py-2 text-xs font-black">Gemini AI</span></div><div class="mt-5 grid gap-4 md:grid-cols-2"><div><label for="aiStoryMood" class="mb-2 block font-black">Kahani ka type</label><select id="aiStoryMood" class="field"><option>Funny</option><option>Love</option><option>Sad</option><option>Horror</option><option>Moral</option><option>Suspense</option><option>Action</option><option>Heartwarming</option><option>Shayari</option><option>Mix</option></select></div><div><label for="aiStoryLang" class="mb-2 block font-black">Kahani ki zaban</label><select id="aiStoryLang" class="field"><option>Hindi</option><option selected>Hinglish</option><option>Urdu</option><option>English</option></select></div><div><label for="aiStoryLength" class="mb-2 block font-black">Video kitne second ka?</label><select id="aiStoryLength" class="field"><option value="20">20 seconds</option><option value="30" selected>30 seconds</option><option value="60">1 minute</option><option value="90">90 seconds</option><option value="120">2 minutes</option><option value="180">3 minutes</option></select></div><div><label for="aiStoryChars" class="mb-2 block font-black">Characters (optional)</label><input id="aiStoryChars" class="field" placeholder="Jaise: Chintu, Meera"></div><div class="md:col-span-2"><label for="aiStoryIdea" class="mb-2 block font-black">Aapka idea (optional)</label><textarea id="aiStoryIdea" rows="3" class="field" placeholder="Jaise: ek gareeb ladka apni imandari se sabka dil jeet leta hai. Khali chhodein to AI khud idea sochega."></textarea></div></div><div class="mt-4 flex flex-wrap gap-3"><button id="aiStoryGenerate" class="cartoon-btn bg-[#1E9BF0] px-5 py-3 font-black text-white">✨ Kahani Banao</button><button id="aiStoryContinue" class="cartoon-btn bg-white px-5 py-3 font-black" disabled>↗️ Kahani aage badhao</button></div><p id="aiStoryStatus" class="mt-3 text-sm font-bold text-[#5D4E3F]" role="status" aria-live="polite">AI kahani banane ke liye button dabayein. Internet zaroori hai.</p><div id="aiStoryResult" class="mt-4" hidden><label for="aiStoryOutput" class="mb-2 block font-black">Aapki AI kahani</label><textarea id="aiStoryOutput" rows="12" class="field" placeholder="Aapki kahani yahan aayegi..."></textarea><div class="mt-3 flex flex-wrap gap-2"><button id="aiStoryUse" class="cartoon-btn bg-[#19B46A] px-4 py-2 font-black text-white">Is kahani ko Prompt Builder mein bhejo →</button><button id="aiStoryCopy" class="cartoon-btn bg-white px-4 py-2 font-black">Copy Kahani</button></div></div></section><section id="setup" class="cartoon-card p-5 sm:p-7"><div class="flex flex-wrap items-start justify-between gap-3"><div><p class="font-black text-[#FF6B2B]">STEP 1 • SETUP</p><h2 class="mt-1 text-3xl font-extrabold sm:text-4xl">Video ka base taiyaar karo</h2></div><span class="rounded-full bg-[#E9F9F0] px-3 py-2 text-sm font-black text-[#12844C]">✓ Auto-calculate on</span></div><div class="mt-6 grid gap-5 md:grid-cols-2"><fieldset><legend class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-film"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M7 3v18"></path><path d="M3 7.5h4"></path><path d="M3 12h18"></path><path d="M3 16.5h4"></path><path d="M17 3v18"></path><path d="M17 7.5h4"></path><path d="M17 16.5h4"></path></svg> Video Size</legend><div class="grid grid-cols-2 gap-2"><button class="chip active">📱 9:16<br><span class="text-xs">Shorts / Reels</span></button><button class="chip ">🖥️ 16:9<br><span class="text-xs">YouTube</span></button></div></fieldset><div><label class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clapperboard"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"></path><path d="m6.2 5.3 3.1 3.9"></path><path d="m12.4 3.4 3.1 4"></path><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"></path></svg> AI Tool</label><select class="field"><option>Veo</option><option>Kling</option><option>Runway</option><option>Pika</option><option>Hailuo</option><option>Meta AI</option><option>Other</option></select></div><fieldset><legend class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timer"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg> Clip Length</legend><div class="grid grid-cols-4 gap-2"><button class="chip ">5s</button><button class="chip active">8s</button><button class="chip ">10s</button><button class="chip ">15s</button></div></fieldset><div><label class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timer"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg> Total Video Seconds</label><input type="number" min="5" max="300" class="field" value="30"></div><fieldset><legend class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-languages"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg> Dialogue Language</legend><div class="flex flex-wrap gap-2"><button class="chip ">Hindi</button><button class="chip active">Hinglish</button><button class="chip ">English</button><button class="chip ">Urdu</button></div></fieldset><fieldset><legend class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg> Mood</legend><div class="flex flex-wrap gap-2"><button class="chip active">Funny</button><button class="chip ">Sad</button><button class="chip ">Heartwarming</button><button class="chip ">Scary</button><button class="chip ">Suspense</button><button class="chip ">Action</button><button class="chip ">Magical</button><button class="chip ">Moral</button><button class="chip ">Mix</button></div></fieldset><fieldset><legend class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Popup Text</legend><div class="flex gap-2"><button class="chip flex-1 active">Haan ✅</button><button class="chip flex-1 ">Nahi ❌</button></div></fieldset><fieldset><legend class="mb-2 flex items-center gap-2 font-black"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-music"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg> Background Music</legend><div class="flex gap-2"><button class="chip flex-1 active">Haan 🎵</button><button class="chip flex-1 ">Nahi 🔇</button></div></fieldset><fieldset><legend class="mb-2 flex items-center gap-2 font-black">🧒 Character Age</legend><div class="flex gap-2"><button class="chip flex-1 ">🧒 Bache<br><span class="text-xs">Cute child</span></button><button class="chip flex-1 ">🧑 Adult<br><span class="text-xs">Policy-safe, bina dadhi</span></button></div></fieldset><fieldset><legend class="mb-2 flex items-center gap-2 font-black">🎙️ Narrator Awaaz</legend><div class="flex gap-2"><button class="chip flex-1 ">👨 Male</button><button class="chip flex-1 ">👩 Female</button></div></fieldset></div><div id="stats" class="mt-6 grid gap-3 rounded-2xl bg-[#241A12] p-4 text-white sm:grid-cols-3"><div><p class="text-xs font-bold text-[#FFC93C]">TOTAL CLIPS</p><p class="text-3xl font-extrabold">4</p><p class="text-xs">ceil(30 ÷ 8s)</p></div><div><p class="text-xs font-bold text-[#FFC93C]">MAX WORDS / CLIP</p><p class="text-3xl font-extrabold">20 words</p><p class="text-xs">8s clip ke liye</p></div><div><p class="text-xs font-bold text-[#FFC93C]">SCRIPT WORDS</p><p class="text-3xl font-extrabold">0</p><p class="text-xs">Abhi tak likhe gaye</p></div></div></section><section id="script-box" class="mt-6 grid gap-5 lg:grid-cols-[1.35fr_.65fr]"><div class="cartoon-card p-5 sm:p-7"><p class="font-black text-[#1E9BF0]">STEP 2 • SCRIPT</p><h2 class="mt-1 text-3xl font-extrabold">Apni kahani yahan likho</h2><textarea id="script" rows="9" placeholder="Jaise: Chhotu ka cycle puncture ho gaya. Usne rassi, dabba aur dimaag milaya..." class="field mt-5 min-h-[210px] resize-y leading-relaxed [overflow-wrap:anywhere]"></textarea><div class="mt-5 grid gap-5 md:grid-cols-2"><div><label class="mb-2 flex items-center gap-2 font-black">🧒 Characters ke naam <span class="text-xs text-[#6F6153]">(comma se; ladki ho to (ladki); khali = auto)</span></label><input id="names" class="field" placeholder="jaise: Ramu (ladka), Meera (ladki)"></div><div><label class="mb-2 flex items-center gap-2 font-black">📍 Jagah <span class="text-xs text-[#6F6153]">(khali = auto)</span></label><input id="loc" class="field" placeholder="jaise: hara-bhara bagh, subah ki dhoop"></div></div><div class="mt-4 rounded-2xl bg-[#FFF0B8] p-3 text-sm font-bold">🎙️ <b>Narrator vs Character:</b> bina naam wali line = Narrator (off-screen awaaz, kisi ka muh nahi hilega). Character ki line: <b>Ramu: ...</b> Scene batana ho to <b>[bracket]</b> mein likho.</div><div class="mt-3 flex flex-wrap items-center justify-between gap-3"><p id="cnt" class="text-sm font-bold text-[#6F6153]">0 words • 0 sentences</p><div class="flex gap-2"><button id="clr" class="cartoon-btn bg-white px-4 py-2 text-sm font-black">Clear</button><button id="ideas2" class="cartoon-btn bg-[#FFC93C] px-4 py-2 text-sm font-black">12 Kahani Ideas Dekho ↓</button></div></div></div><div class="cartoon-card bg-[#FFF0F3] p-5"><h3 class="text-xl font-extrabold">Kaise kaam karega?</h3><ol class="mt-4 space-y-3 text-sm font-bold leading-relaxed"><li><b>1.</b> Script ko sentences mein todte hain.</li><li><b>2.</b> Har clip max words ke andar rehta hai.</li><li><b>3.</b> Har clip ko Character Bible se lock karte hain.</li><li><b>4.</b> Copy → Veo mein paste → video!</li></ol><div class="mt-5 rounded-2xl bg-white p-3 text-sm font-bold">💡 <b>Tip:</b> Ek sentence = ek emotion. Chhote sentences = zyada clear lip-sync.</div></div></section><section id="ideas" hidden class="mt-6"><h2 class="text-3xl font-extrabold">📚 12 Kahani Ideas</h2><p class="mt-1 text-sm font-bold text-[#6F6153]">Jo pasand aaye, "Ye script lo" dabao.</p><div id="ideaGrid" class="mt-5 grid gap-5 md:grid-cols-2"></div></section><section class="mt-8 text-center"><button id="go" class="cartoon-btn bg-[#19B46A] px-7 py-4 text-xl font-black text-white disabled:cursor-not-allowed disabled:opacity-50 sm:px-10"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles mr-2 inline"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg> Prompts Banao ✨</button><p id="gp" class="mt-3 text-sm font-bold text-[#6F6153]">Script likho aur button dabao.</p><p id="msg" class="mt-1 text-sm font-black text-[#D92D20]"></p></section><div id="out"></div><section id="kaise-banaye" class="cartoon-card mt-10 p-5 sm:p-7"><h2 class="text-3xl font-extrabold sm:text-4xl">Cartoon Video Prompt Kaise Banaye? - Free AI Tool</h2><p class="mt-3 max-w-3xl text-sm font-bold leading-relaxed text-[#5D4E3F] sm:text-base">Hindi cartoon script se ready AI video prompt banane ke liye koi account ya payment nahi chahiye. Bas apni kahani likho, video ka setup chuno, aur taiyaar prompt ko apne pasand ke AI tool me paste karo.</p><ol class="mt-5 grid gap-3 sm:grid-cols-3"><li class="rounded-2xl bg-[#FFFBEB] p-4"><p class="text-xs font-black text-[#FF6B2B]">STEP 1</p><h3 class="mt-1 text-lg font-extrabold">Script likho</h3><p class="mt-1 text-sm font-bold leading-relaxed text-[#5D4E3F]">Apni Hindi ya Hinglish kahani chhote-chhote sentences me likho. Chahoge to 12 ready kahani ideas me se bhi chun sakte ho.</p></li><li class="rounded-2xl bg-[#FFFBEB] p-4"><p class="text-xs font-black text-[#FF6B2B]">STEP 2</p><h3 class="mt-1 text-lg font-extrabold">Setup chuno</h3><p class="mt-1 text-sm font-bold leading-relaxed text-[#5D4E3F]">Video size, AI tool, clip length, total seconds, language, mood, popup text aur music chuno. Clips aur max words apne aap calculate ho jayenge.</p></li><li class="rounded-2xl bg-[#FFFBEB] p-4"><p class="text-xs font-black text-[#FF6B2B]">STEP 3</p><h3 class="mt-1 text-lg font-extrabold">Prompt copy karke paste karo</h3><p class="mt-1 text-sm font-bold leading-relaxed text-[#5D4E3F]">Prompt banao, Character Bible check karo, phir prompt copy karke Veo, Kling ya Hailuo me paste karo aur cartoon video banao.</p></li></ol></section><section id="saved-prompts" class="mt-10"><div class="flex flex-wrap items-end justify-between gap-3"><div><h2 class="text-3xl font-extrabold">📂 Mere Saved Prompts</h2><p id="sc" class="mt-1 text-sm font-bold text-[#6F6153]">Is session me save hue prompts — 0 saved.</p></div></div><div id="saved" class="mt-4 grid gap-3"><p class="rounded-[22px] border-[3px] border-dashed border-[#241A12] bg-white/60 p-5 text-sm font-bold text-[#6F6153]">Abhi koi saved prompt nahi hai.</p></div></section><section id="premium" class="mt-10 overflow-hidden rounded-[28px] border-[3px] border-[#241A12] bg-[#241A12] text-white shadow-[8px_8px_0_#FF6B2B]"><div class="grid md:grid-cols-2"><div class="p-6 sm:p-8"><p class="flex items-center gap-2 font-black text-[#FFC93C]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"></path><path d="M5 21h14"></path></svg> PREMIUM • JALD AA RAHA HAI</p><h2 class="mt-2 text-3xl font-extrabold leading-tight sm:text-4xl">Zyada kahani,<br>zyada maza.</h2><p class="mt-3 font-bold text-white/80">Ye sirf ek preview hai. Abhi koi payment ya account nahi hai.</p></div><div class="grid gap-3 bg-white p-6 text-[#241A12] sm:p-8"><div class="rounded-2xl border-2 border-[#241A12] p-4"><p class="font-black">FREE</p><p class="mt-1 text-sm font-bold">3 generations / din • 2 characters • Basic prompts</p></div><div class="rounded-2xl border-[3px] border-[#FF6B2B] bg-[#FFF0E6] p-4"><p class="font-black text-[#FF6B2B]">PREMIUM ⭐</p><p class="mt-1 text-sm font-bold">Unlimited generations • Prompts save karo • Zyada characters + style presets</p><button class="cartoon-btn mt-3 bg-[#FFC93C] px-4 py-2 text-sm font-black">Premium ka intezaar karo</button></div></div></div></section><section id="faq" class="cartoon-card mt-10 p-5 sm:p-7"><h2 class="text-3xl font-extrabold sm:text-4xl">Cartoon Prompt Builder — FAQ</h2><p class="mt-2 text-sm font-bold leading-relaxed text-[#5D4E3F]">Free AI tool ke baare me aksar poochhe jaane wale sawaal.</p><div class="mt-5 space-y-3"><div class="rounded-2xl bg-[#FFFBEB] p-4"><h3 class="text-base font-extrabold leading-snug [overflow-wrap:anywhere]">Ye tool free hai?</h3><p class="mt-2 text-sm font-bold leading-relaxed text-[#5D4E3F] [overflow-wrap:anywhere]">Haan, ye tool free hai. Roz 3 free generations milti hain, jisme Character Bible aur har clip ka ready prompt banta hai.</p></div><div class="rounded-2xl bg-[#FFFBEB] p-4"><h3 class="text-base font-extrabold leading-snug [overflow-wrap:anywhere]">Kaunse AI tools ke liye prompt banega?</h3><p class="mt-2 text-sm font-bold leading-relaxed text-[#5D4E3F] [overflow-wrap:anywhere]">Veo (Gemini/Flow), Kling, Hailuo, Runway, Pika aur Meta AI ke liye prompt banega. Setup me apna AI tool chuno, phir usi ke hisaab se prompt taiyaar hoga.</p></div><div class="rounded-2xl bg-[#FFFBEB] p-4"><h3 class="text-base font-extrabold leading-snug [overflow-wrap:anywhere]">Hindi me script chalegi?</h3><p class="mt-2 text-sm font-bold leading-relaxed text-[#5D4E3F] [overflow-wrap:anywhere]">Haan, Hindi me script chalegi. Hindi, Hinglish, English aur Urdu me dialogue likh sakte ho. Apni kahani usi language me likho, jisme video chahiye.</p></div><div class="rounded-2xl bg-[#FFFBEB] p-4"><h3 class="text-base font-extrabold leading-snug [overflow-wrap:anywhere]">Character same kaise rahega?</h3><p class="mt-2 text-sm font-bold leading-relaxed text-[#5D4E3F] [overflow-wrap:anywhere]">Character Bible se character same rahega. Har clip me chehra, baal, outfit aur awaaz ka same description lock rehta hai, isliye har clip me look badalta nahi.</p></div><div class="rounded-2xl bg-[#FFFBEB] p-4"><h3 class="text-base font-extrabold leading-snug [overflow-wrap:anywhere]">Kitne second ki video bana sakte hain?</h3><p class="mt-2 text-sm font-bold leading-relaxed text-[#5D4E3F] [overflow-wrap:anywhere]">30 second, 60 second ya usse lambi video bana sakte hain. Total seconds aur clip length chuno, tool apne aap total clips aur har clip ke max words bata dega.</p></div></div></section><footer class="mt-8 flex flex-col gap-3 text-sm font-bold text-[#6F6153]"><div class="flex flex-wrap items-center justify-between gap-3"><span>Made by Haider Cartoon Studio • Script daalo, Prompt pao</span><span>100% client-side • Koi upload nahi • Saved prompts is session ke liye</span></div><p class="leading-relaxed [overflow-wrap:anywhere]">Ye website sirf prompt banati hai; video aap apne AI tool me banate ho (account aur kharcha us tool ka). Haider Cartoon Studio ka free tool Hindi cartoon, 2D cartoon video aur AI cartoon video banane me madad karta hai. Yahan se cartoon kahani ke liye funny cartoon aur sad cartoon story jaise prompts banao.</p></footer></main></div></div><script>
+const st={size:"9:16",len:8,lang:"Hinglish",mood:"Funny",age:"Bache",voice:"Male",popup:"Haan",music:"Haan"};
+/* ---------- mood data: SFX + music + popup + speed (Master File Sec 4) ---------- */
+const M={
+Funny:{sp:2.8,emo:'playful, exaggerated, cheeky',sfx:['cartoon boing','slide-whistle','comic "pop"','record-scratch','sad-trombone wah-wah','bright "ding"','squeaky shoe'],mus:'quirky pizzicato strings and ukulele, low volume',pop:['BOING!','OOPS!','WHAT?!','HAHA!'],pc:'yellow-orange comic burst, pop-in with a small screen shake',cam:'quick punch-in zooms, bouncy handheld feel',act:'squash-and-stretch, bulging eyes, jaw drop, quick double-takes'},
+Sad:{sp:1.8,emo:'soft, sad, slow, a little shaky',sfx:['soft rain','slow clock tick','single piano note','gentle sigh','distant wind','slow footsteps'],mus:'slow piano with soft violin, minor key, very low volume',pop:['...'],pc:'soft white text, gentle fade-in and fade-out, no shake',cam:'slow push-in, soft blurred background',act:'slow movements, a single tear, drooping shoulders, dim colours'},
+Heartwarming:{sp:2.4,emo:'warm, gentle, smiling',sfx:['soft chime','sparkle','birds chirping','gentle laugh','warm bell'],mus:'acoustic guitar and light flute, warm and low',pop:['Aww!','♥'],pc:'pink-gold soft glow, small hearts floating up',cam:'gentle push-in, warm light',act:'hugs, shy smiles, soft glow around the characters'},
+Scary:{sp:2.0,emo:'whispery, tense, then sudden',sfx:['creaky door','owl hoot','low drone','thunder','heartbeat thump','gulp'],mus:'low cello with a soft eerie music box, low volume',pop:['?','!'],pc:'red-white flash, short shake',cam:'slow creeping dolly, tilted angle',act:'wide frightened eyes, trembling, long shadows (kid-friendly spooky, no gore)'},
+Suspense:{sp:2.0,emo:'hushed, curious, tense',sfx:['tick-tock','slow footsteps','heartbeat','rising tension swell','glass clink','sudden stinger'],mus:'low pulsing strings with silent gaps',pop:['?'],pc:'white text with a freeze-frame zoom',cam:'slow zoom on clues, dramatic freeze-frame',act:'sneaking, peeking, eyes darting'},
+Action:{sp:3.2,emo:'loud, fast, excited',sfx:['whoosh','tyre screech','cartoon "bam"','thwack','dust-cloud poof','zoom'],mus:'fast drums and energetic brass',pop:['ZOOM!','WHOOSH!','BAM!'],pc:'bold red-yellow letters with speed lines and shake',cam:'fast tracking shots, screen shake',act:'running, jumping, speed lines, dust clouds (cartoon-safe, no injury)'},
+Magical:{sp:2.4,emo:'wondrous, light, dreamy',sfx:['sparkle','harp glissando','bell chimes','magic swoosh','twinkle'],mus:'dreamy harp and celesta, soft choir',pop:['✨','WOW!'],pc:'purple-gold glowing text with glitter',cam:'floating orbit, soft glow',act:'glitter trails, floating objects, glowing eyes'},
+Moral:{sp:2.2,emo:'calm, clear, thoughtful',sfx:['page flip','soft "ding" when the lesson lands','light-bulb "pop"','soft chime'],mus:'calm light piano, low volume',pop:['Seekh','Yaad rakho'],pc:'clean white-on-teal text, steady for 3 to 4 seconds',cam:'steady medium shots, slow push-in',act:'clear gestures, thinking pose, light-bulb idea'}
+};
+
+/* ---------- looks for Character Bible (new script = new looks) ---------- */
+const LK=[['round face, big brown eyes, short spiky black hair','yellow t-shirt with a red star, blue shorts, red sandals'],
+['chubby cheeks, curly brown hair, round yellow-framed glasses','maroon hoodie with white sleeve stripes, grey joggers, white sneakers'],
+['small face, side-parted black hair, big dimples','green kurta, white pyjama, brown sandals'],
+['gap-tooth grin, messy hair with one curl','sky-blue t-shirt with an orange star, beige shorts, brown sandals']];
+const LG=[['round face, two black pigtails with red ribbons, rosy cheeks','pink frock with white dots, yellow leggings, blue shoes'],
+['soft round face, long braid on the left shoulder, big sparkling eyes','orange dress with a blue belt, white shoes'],
+['curly black hair with a yellow hairband, big dimples','purple kurti, white leggings, red sandals']];
+const SET=[['bagh|garden|park|बाग|पार्क','sunny green park with trees and flowers'],['school|स्कूल','colourful Indian school courtyard'],['ghar|घर|kitchen|रसोई','cosy Indian home interior'],['raat|रात|night','Indian street at night, moon, warm lamps'],['barish|बारिश|rain','rainy Indian street with puddles'],['mela|मेला','colourful village fair'],['gali|गली|bazaar|market|बाज़ार','colourful Indian street market']];
+const TYPO=[['आगर','अगर'],['क्यों के','क्योंकि'],['क्युकी','क्योंकि'],['क्यूंकि','क्योंकि'],['लेकीन','लेकिन'],['मुजे','मुझे'],['जादा','ज़्यादा'],['सायद','शायद'],['पहेले','पहले'],['बोहत','बहुत'],['अभि','अभी'],['कहानि','कहानी']];
+
+/* ---------- helpers ---------- */
+const wc=t=>t.trim().split(/\s+/).filter(Boolean).length;
+const f1=n=>(Math.round(n*10)/10).toFixed(1);
+const NARR=/^(narrator|naretar|nrator|voiceover|vo|नरेटर|नैरेटर|सूत्रधार)$/i;
+function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h}
+
+function fixSpelling(t){
+  const rep=[];
+  TYPO.forEach(([a,b])=>{
+    const re=new RegExp('(?<![\\u0900-\\u097F\\w])'+a.replace(/ /g,'\\s+')+'(?![\\u0900-\\u097F\\w])','g');
+    let n=0;t=t.replace(re,()=>{n++;return b});
+    if(n)rep.push({a,b,n});
+  });
+  const t2=t.replace(/[ \t]{2,}/g,' ').replace(/\s+([,।!?])/g,'$1');
+  if(t2!==t){rep.push({a:'extra space / gap',b:'ek space',n:1});t=t2}
+  return {t,rep};
+}
+
+const SV='bola|boli|bole|kaha|kaho|poocha|pucha|chillaya|chillayi';
+const STOP=['Ek','Aaj','Us','Sab','Tabhi','Phir','Pehle','Woh','Usne','Ye','Wo','Jab','Ab','Aur','Dono'];
+function guess(cx,last){
+  if(!new RegExp('\\b(?:'+SV+')\\b').test(cx))return /ladki/i.test(cx)?'Ladki':last;
+  const ws=cx.replace(/[,.!?]/g,'').split(/\s+/).filter(Boolean),ok=w=>/^[A-Z][a-z]+$/.test(w)&&!STOP.includes(w);
+  let n=ws.findIndex((w,i)=>i>0&&ok(w));if(n<0&&ws[0]&&ok(ws[0]))n=0;
+  return n<0?last:ws[n]+(ws[n+1]==='ji'?' ji':'');
+}
+function parse(txt){
+  const units=[];let last='Kirdaar';
+  const push=(who,s,hint)=>{if(s.trim())units.push({who,text:s.trim(),hint})};
+  txt.split(/\n+/).forEach(raw=>{
+    let l=raw.trim();if(!l)return;
+    const hint=[];
+    l=l.replace(/\[([^\]]+)\]/g,(_,x)=>{hint.push(x.trim());return ''}).trim();
+    if(!l){units.push({who:'NARRATOR',text:'',hint});return}
+    let who='NARRATOR',lab=false;
+    const m=l.match(/^([^\s:：\d“"]+(?:\s[^\s:：\d“"]+)?)\s*[:：]\s*(.+)$/);
+    if(m){who=NARR.test(m[1].trim())?'NARRATOR':m[1].trim();l=m[2].trim();lab=true}
+    l.split(/(?<=[।.!?…][”"]?)\s+/).forEach((s,i)=>{
+      const hh0=i?[]:hint;
+      if(lab||!/[“"]/.test(s)){push(who,s,hh0);if(lab&&who!=='NARRATOR')last=who;return}
+      const parts=s.split(/([“"][^”"]+[”"])/).filter(x=>x.trim());
+      parts.forEach((p,k)=>{
+        const hh=k?[]:hh0;
+        if(/^[“"]/.test(p)){
+          const cx=(parts[k-1]||'')+' '+(parts[k+1]||'');
+          const sp=guess(cx,last);last=sp;
+          push(sp,p.replace(/[“”"]/g,''),hh);
+        }else push('NARRATOR',p,hh);
+      });
+    });
+  });
+  return units;
+}
+function chunk(t,max){
+  const ws=t.split(/\s+/),r=[];
+  for(let i=0;i<ws.length;){
+    let j=Math.min(i+max,ws.length);
+    if(j<ws.length)for(let k=j;k>i+max/2;k--)if(/[,،]$/.test(ws[k-1])){j=k;break}
+    r.push(ws.slice(i,j).join(' '));i=j;
+  }
+  return r;
+}
+function pack(units,max){
+  const clips=[];let cur=null,pend=[];
+  for(const u of units){
+    if(!u.text){pend.push(...u.hint);continue}
+    const parts=wc(u.text)<=max?[u.text]:chunk(u.text,max);
+    parts.forEach((p,pi)=>{
+      const pw=wc(p),cost=pw+(cur&&cur.u.length?1:0);
+      if(!cur||cur.w+cost>max){cur={u:[],w:0,hint:[]};clips.push(cur)}
+      cur.u.push({who:u.who,text:p,w:pw});cur.w+=cost;
+      if(pi===0){cur.hint.push(...pend,...u.hint);pend=[]}
+    });
+  }
+  if(pend.length&&clips.length)clips[clips.length-1].hint.push(...pend);
+  return clips;
+}
+
+/* ---------- Character Bible ---------- */
+function makeBible(names,script){
+  const h=hash(script||'x'),adult=st.age==='Adult';
+  return names.map((raw,i)=>{
+    const girl=/\((?:ladki|girl|female)\)/i.test(raw),n=raw.replace(/\(.*?\)/g,'').trim(),P=girl?LG:LK;
+    const [face,outfit]=P[(h+i)%P.length];
+    const age=adult?'young adult about 25 years old, friendly cartoon face':'cute cartoon child about 8 years old';
+    return `${n.toUpperCase()}: ${age}, ${face}, warm wheatish skin, ${outfit}. Clean-shaven, no beard, no moustache. OUTFIT AND FACE NEVER CHANGE.`;
+  }).join('\n');
+}
+
+/* ---------- one clip prompt ---------- */
+function clipPrompt(c,i,N,ctx){
+  const mk=moodFor(c),m=M[mk],len=st.len,sp=m.sp;
+  const spd=sp<=2?'Slow':sp>=3?'Fast':'Normal';
+  let t=0.5;const tl=[],dl=[];
+  const hasN=c.u.some(u=>u.who==='NARRATOR');
+  const chars=[...new Set(c.u.filter(u=>u.who!=='NARRATOR').map(u=>u.who))];
+  c.u.forEach(u=>{
+    const d=Math.min(u.w/sp,len-0.5-t),a=t,b=t+Math.max(d,0.8);
+    const voice=u.who==='NARRATOR'?`${st.voice==='Male'?'warm male':'warm female'} narrator voice, off-screen`:`${u.who}'s own ${st.age==='Adult'?'young adult':'child'} voice, lip-synced`;
+    dl.push(`- ${f1(a)}-${f1(b)}s | ${u.who==='NARRATOR'?'NARRATOR (off-screen voiceover, not a character)':u.who} | "${u.text}" | ${st.lang} | ${spd} | ${m.emo} | ${voice}`);
+    tl.push(`${f1(a)}-${f1(b)}s: ${u.who==='NARRATOR'?'narrator speaks; the screen shows what the words describe':u.who+' speaks (lip-sync)'}; ${m.act}.`);
+    t=b+0.3;
+  });
+  const end=Math.min(Math.max(t,len-1.5),len-0.5);
+  const hint=c.hintTxt!==undefined?c.hintTxt:c.hint.join('; ');
+  const first=c.u[0].text.split(/\s+/).slice(0,10).join(' ');
+  const visual=hint||`Draw, as a clear cartoon scene, exactly what the spoken words mean ("${first}…"). Show a new visible action every 2 to 3 seconds. Use props and objects mentioned in the words.`;
+  const sf=m.sfx,n=sf.length,o=(i*2)%n,mid=f1(len*0.45);
+  const sfx=[`0.5s ${(AMB[mk]||"soft outdoor ambience, birds")}`,`${mid}s ${sf[o]}`,`${f1(len-1.2)}s ${sf[(o+1)%n]}`];
+  const nums=c.u.map(u=>u.text).join(' ').match(/\d{3,4}/);
+  const pw=c.popTxt!==undefined?c.popTxt:(nums?nums[0]:m.pop[i%m.pop.length]);
+  const popup=st.popup==='Haan'&&pw?`"${pw}" appears at ${f1(Math.max(0.5,len*0.5))}s for 1.2s, ${m.pc}. Sound effect plays on the same frame. (This is the ONLY on-screen text.)`:'No popup text.';
+  const rule=(hasN?'NARRATOR RULE: the narrator is only an off-screen voiceover, not a character. While the narrator talks, NO character on screen speaks: all mouths stay closed, no lip movement, no speech bubbles. ':'')+(chars.length?`${hasN?'Only when a character line is playing, ':''}${chars.join(' and ')} lip-sync${chars.length>1?'':'s'} ONLY ${chars.length>1?'their own':'his/her own'} line; everyone else keeps the mouth closed. `:'');
+  return `CLIP ${i+1} of ${N} | Duration: ${len} seconds | Aspect: ${st.size} | Tool: ${ctx.tool}
+
+STYLE: High-quality 2D cartoon animation, clean smooth thick outlines, soft cel shading, bright saturated warm colours, big expressive eyes, bouncy fluid motion. Same art style in every clip.
+
+CONTINUITY: ${i?"Continuing from the last frame of the previous clip. Same characters, same faces, same outfits, same location, same colours. Change nothing.":"First clip. Establish the characters and location clearly."}
+
+CHARACTERS (LOCKED, repeat exactly):
+${ctx.bible}
+
+SETTING: ${ctx.loc}
+
+VISUAL (what must be clearly SEEN): ${visual}
+
+CAMERA: ${st.size==='9:16'?'Vertical framing, subject centred':'Wide cinematic framing'}; ${m.cam}.
+
+TIMELINE:
+0.0-0.5s: Scene opens, characters in position, mouths closed.
+${tl.join('\n')}
+${f1(end)}-${len}.0s: Ending pose / reaction. Clean hold for the next clip.
+
+DIALOGUE / VOICEOVER:
+${dl.join('\n')}
+${rule}Dialogue must finish before ${len-0.5}s.
+
+SOUND EFFECTS (generate in the audio):
+${sfx.map(x=>'- '+x).join('\n')}
+
+BACKGROUND MUSIC: ${st.music==='Haan'?m.mus:'None'}
+
+POPUP TEXT: ${popup}
+
+NEGATIVE: No subtitles or captions of the dialogue, no stuck text on screen, no beard, no moustache, no realistic human faces, no 3D render, no photorealism, no gore, no weapons, no outfit change, no face change, no extra characters, no distorted hands, no logo, no watermark, no brand names.`;
+}
+
+
+
+
+const AMB={Funny:'light cartoon street ambience',Sad:'soft wind',Scary:'low wind drone',Action:'busy street ambience'};
+M.Mix=M.Heartwarming;
+function moodFor(c){if(st.mood!=='Mix')return st.mood;const t=c.u.map(u=>u.text).join(' ');return /!/.test(t)?'Funny':/\?/.test(t)?'Suspense':'Heartwarming'}
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const IDEAS=[{"emoji": "📺", "title": "Dadi ka Smart TV", "tag": "Funny", "script": "Dadi ne pehli baar smart TV on kiya. TV ne bola, “Namaste Dadi!” Dadi hairan hokar boli, “Arre, ye TV toh baat bhi karta hai!” Pota hasta hua bola, “Dadi, ab TV aapki kahani sunega.” Dadi ne muskurakar kaha, “Toh pehle meri kahani suno, TV beta!”"}, {"emoji": "🎈", "title": "Pappu ka Gubbara Mission", "tag": "Action", "script": "Pappu ka laal gubbara hawa mein ud gaya. Pappu bola, “Ruk ja, mere dost!” Woh cycle par peeche bhaaga. Gubbara ek ped par atak gaya. Pappu ne lambi chhadi se use bacha liya aur bola, “Ab tum kahin nahi jaoge!”"}, {"emoji": "🧠", "title": "Chhotu ki Chalaki", "tag": "Funny", "script": "Chhotu ka cycle puncture ho gaya. Usne rassi, dabba aur dimaag milaya. Chhotu bola, “Cycle nahi chalegi, toh dimaag chalega!” Usne ek naya jugaad banaya. Sab dost taaliyan bajane lage."}, {"emoji": "🍞", "title": "Ek Roti ki Keemat", "tag": "Moral", "script": "Ramu ke paas sirf ek roti thi. Ek bhookha bachcha uske saamne aaya. Ramu ne roti aadhi kar di aur bola, “Aadhi tumhari, aadhi meri.” Bachcha muskuraya. Us din Ramu ko samajh aaya, baantne se pyaar badhta hai."}, {"emoji": "⌛", "title": "Dada ji ka Intezaar", "tag": "Heartwarming", "script": "Dada ji roz park ki bench par baithe rehte. Beta door sheher mein tha. Aaj phone aaya, “Papa, main aa raha hoon!” Dada ji ki aankhon mein khushi aa gayi. Unhone bench par do jagah banayi, ek apne liye, ek apne bete ke liye."}, {"emoji": "🤝", "title": "Bichhda Dost", "tag": "Heartwarming", "script": "Bachpan ke dost saalon baad mile. Pehle dono chup rahe, phir ek saath has pade. Ek bola, “Tu ab bhi waisa hi hai!” Doosra bola, “Aur tu ab bhi mera yaar hai!” Dosti waqt se badi hoti hai."}, {"emoji": "☔", "title": "Do Ajnabi aur Ek Chhatri", "tag": "Heartwarming", "script": "Baarish tez ho gayi. Ek ladki ke paas chhatri thi, ek ladke ke paas nahi. Ladki ne chhatri aage badhayi aur boli, “Aao, ek chhatri mein do dost!” Baarish ruk gayi, par ek nayi dosti shuru ho gayi."}, {"emoji": "❤️", "title": "Maa ka Pyaar", "tag": "Heartwarming", "script": "Beta thak kar ghar aaya. Maa ne bina poochhe khana laga diya. Beta bola, “Maa, aapko kaise pata tha?” Maa muskurayi aur boli, “Maa ko sab pata hota hai.” Us ek nivaale mein poori duniya ka pyaar tha."}, {"emoji": "🏏", "title": "Bachpan ka Dost", "tag": "Funny", "script": "Gully cricket mein purana dost wapas aaya. Sabne kaha, “Aaj toh match maza aayega!” Pehli ball par hi catch chhoot gaya. Sab has pade. Dost bola, “Catch chhoota, dosti nahi!”"}, {"emoji": "👑", "title": "Akbar aur Birbal ki Khichdi", "tag": "Funny", "script": "Akbar ne poocha, “Birbal, khichdi kaise pakti hai?” Birbal bola, “Jahaanpanaah, sabr se.” Akbar ne jaldi machayi. Birbal ne hansti hui handi dikhayi aur bola, “Huzoor, jaldi ka kaam, kachchi khichdi!” Darbar mein hansi goonj gayi."}, {"emoji": "⚔️", "title": "Shivaji Maharaj ke Bachpan ki Himmat", "tag": "Magical", "script": "Chhote Shivaji ne qile ki oonchi deewar dekhi. Dost ne kaha, “Ye bahut ooncha hai.” Shivaji ne himmat se kaha, “Himmat oonchi ho, toh deewar chhoti lagti hai.” Unhone saathi ka haath pakda aur aage badh gaye."}, {"emoji": "🐎", "title": "Maharana Pratap aur Chetak ki Wafadari", "tag": "Action", "script": "Maharana Pratap ke ghode Chetak ne tez daud lagayi. Samne nadi thi. Pratap ne kaha, “Chetak, hum peeche nahi hatenge!” Chetak ne oonchi chhalaang lagayi. Dono ne dikhaya, wafadari kabhi haar nahi maanti."}];
+const KEY={'Video Size':'size','Clip Length':'len','Dialogue Language':'lang','Mood':'mood','Popup Text':'popup','Background Music':'music','Character Age':'age','Narrator Awaaz':'voice'};
+function cv(k,t){if(k==='size')return t.match(/\d+:\d+/)[0];if(k==='len')return String(parseInt(t));if(k==='popup'||k==='music')return /Haan/.test(t)?'Haan':'Nahi';if(k==='age')return /Adult/.test(t)?'Adult':'Bache';if(k==='voice')return /Female/.test(t)?'Female':'Male';return t.trim()}
+$$('#setup fieldset').forEach(f=>{const lt=f.querySelector('legend').textContent,k=KEY[Object.keys(KEY).find(n=>lt.includes(n))];if(!k)return;f.querySelectorAll('.chip').forEach(b=>{b.dataset.k=k;b.dataset.v=cv(k,b.textContent)})});
+function paint(){$$('.chip[data-k]').forEach(b=>b.classList.toggle('active',String(st[b.dataset.k])===b.dataset.v))}
+document.addEventListener('click',e=>{const b=e.target.closest('.chip[data-k]');if(!b)return;st[b.dataset.k]=b.dataset.k==='len'?+b.dataset.v:b.dataset.v;paint();stats()});
+const tot=$('#setup input[type=number]'),tool=$('#setup select');
+function spd(){return M[st.mood].sp}
+function stats(){
+  const t=+tot.value||30,clips=Math.ceil(t/st.len),mx=Math.max(4,Math.floor((st.len-1)*spd())),w=wc($('#script').value);
+  const d=$$('#stats > div');
+  d[0].children[1].textContent=clips;d[0].children[2].textContent=`ceil(${t} ÷ ${st.len}s)`;
+  d[1].children[1].textContent=mx+' words';d[1].children[2].textContent=`${st.len}s clip, ${st.mood} mood`;
+  d[2].children[1].textContent=w;d[2].children[2].textContent=w?(w>clips*mx?'Script lambi hai, clips badhenge':'Total seconds mein aa jayegi'):'Abhi tak likhe gaye';
+  const s=$('#script').value.trim();$('#cnt').textContent=`${w} words • ${s?s.split(/(?<=[।.!?…][”"]?)\s+/).filter(Boolean).length:0} sentences`;
+}
+['input','change'].forEach(ev=>{tot.addEventListener(ev,stats);$('#script').addEventListener(ev,stats)});
+paint();stats();
+/* ideas */
+$('#ideaGrid').innerHTML=IDEAS.map((x,i)=>`<div class="cartoon-card p-5"><div class="flex items-center justify-between gap-3"><span class="text-5xl">${x.emoji}</span><span class="rounded-full bg-[#FFC93C] px-3 py-1 text-xs font-black">${x.tag}</span></div><h3 class="mt-3 text-xl font-extrabold">${i+1}. ${x.title}</h3><p class="mt-2 text-sm font-bold leading-relaxed text-[#5D4E3F]">${x.script.slice(0,110)}…</p><button data-i="${i}" class="use cartoon-btn mt-4 bg-[#FF6B2B] px-4 py-2 text-sm font-black text-white">Ye script lo ✨</button></div>`).join('');
+$('#ideaGrid').addEventListener('click',e=>{const b=e.target.closest('.use');if(!b)return;const x=IDEAS[b.dataset.i];$('#script').value=x.script;$('#names').value='';if(M[x.tag]||x.tag==='Mix')st.mood=x.tag;paint();stats();$('#ideas').hidden=true;$('#script-box').scrollIntoView({behavior:'smooth'})});
+const showIdeas=()=>{$('#ideas').hidden=false;$('#ideas').scrollIntoView({behavior:'smooth'})};
+$('#ideas1').onclick=$('#ideas2').onclick=showIdeas;
+$('#clr').onclick=()=>{$('#script').value='';$('#out').innerHTML='';stats()};
+/* generate */
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let CL=[],CTX={},SAVED=[],GEN=0;
+const card='cartoon-card mt-6 p-5 sm:p-7',btn='cartoon-btn px-4 py-2 text-sm font-black';
+function copy(t,el,label){
+  const ok=()=>{const o=el.textContent;el.textContent=label||'Copy ho gaya ✔';setTimeout(()=>el.textContent=o,1600)};
+  const fb=()=>{const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove();ok()};
+  navigator.clipboard?navigator.clipboard.writeText(t).then(ok,fb):fb();
+}
+const TL={Veo:[['Gemini','https://gemini.google.com/'],['Flow','https://labs.google/fx/tools/flow']],Kling:[['Kling','https://kling.ai/']],Runway:[['Runway','https://runwayml.com/']],Pika:[['Pika','https://pika.art/']],Hailuo:[['Hailuo','https://hailuoai.video/']],'Meta AI':[['Meta AI','https://www.meta.ai/']]};
+function fillOpen(){const l=TL[tool.value]||[];$$('.op').forEach(d=>d.innerHTML=l.length?l.map(([n,u])=>`<button data-u="${u}" class="go-tool ${btn} bg-[#19B46A] text-white">🚀 Copy karke ${n} kholo</button>`).join(''):'<span class="text-sm font-bold text-[#6F6153]">Apne tool me prompt copy karke paste karo.</span>')}
+tool.addEventListener('change',fillOpen);
+document.addEventListener('click',e=>{const b=e.target.closest('.go-tool');if(!b)return;const t=b.closest('section').querySelector('.pre').textContent;copy(t,b,'Copy ho gaya ✔ tool khul raha hai');window.open(b.dataset.u,'_blank','noopener')});
+function savedUI(){
+  $('#hs').textContent='📂 Saved Prompts: '+SAVED.length;$('#sb').textContent=`📂 Saved Prompts: ${SAVED.length} • Is session ke liye`;$('#sc').textContent=`Is session me save hue prompts — ${SAVED.length} saved.`;
+  $('#saved').innerHTML=SAVED.length?SAVED.map((s,i)=>`<div class="rounded-2xl border-[3px] border-[#241A12] bg-white p-4"><p class="font-black">${s.title}</p><div class="mt-3 flex gap-2"><button data-c="${i}" class="${btn} bg-[#FFC93C]">Copy</button><button data-d="${i}" class="${btn} bg-white">Delete</button></div></div>`).join(''):'<p class="rounded-[22px] border-[3px] border-dashed border-[#241A12] bg-white/60 p-5 text-sm font-bold text-[#6F6153]">Abhi koi saved prompt nahi hai.</p>';
+}
+$('#saved').addEventListener('click',e=>{const c=e.target.dataset.c,d=e.target.dataset.d;if(c!==undefined)copy(SAVED[c].text,e.target);if(d!==undefined){SAVED.splice(d,1);savedUI()}});
+$('#go').onclick=()=>{
+  const msg=$('#msg');msg.textContent='';
+  const raw=$('#script').value;
+  if(!raw.trim()){msg.textContent='Pehle thodi si script likho ya ek idea chuno.';return}
+  const {t,rep}=fixSpelling(raw),units=parse(t);
+  const max=Math.max(4,Math.floor((st.len-1)*spd()));
+  CL=pack(units,max);
+  if(!CL.length){msg.textContent='Script mein koi dialogue nahi mila.';return}
+  let names=$('#names').value.split(',').map(s=>s.trim()).filter(Boolean);
+  if(!names.length)names=[...new Set(units.filter(u=>u.who!=='NARRATOR').map(u=>u.who))];
+  if(!names.length)names=['Chhotu'];
+  let loc=$('#loc').value.trim();
+  if(!loc){const s=SET.find(([k])=>new RegExp(k,'i').test(t.toLowerCase()));loc=(s?s[1]:'colourful Indian neighbourhood street')+', bright warm lighting; SAME location in every clip'}
+  CTX={tool:tool.value,loc,bible:makeBible(names,t)};
+  GEN++;$('#gb').textContent='Aaj ki Generations: '+GEN;$('#gp').textContent='Generations aaj: '+GEN;
+  const total=CL.length*st.len,want=+tot.value||0,tw=units.reduce((a,u)=>a+wc(u.text),0),cw=CL.reduce((a,c)=>a+c.u.reduce((x,u)=>x+u.w,0),0);
+  let o=`<section class="${card}"><p class="font-black text-[#12844C]">✅ SPELLING CHECK</p><h2 class="mt-1 text-2xl font-extrabold">Spelling Correction Report</h2>`;
+  o+=rep.length?`<div class="scrollx mt-4"><table class="tbl"><tr><th>#</th><th>Aapne likha</th><th>Maine kiya</th><th>Baar</th></tr>${rep.map((r,i)=>`<tr><td>${i+1}</td><td>${r.a}</td><td>${r.b}</td><td>${r.n}</td></tr>`).join('')}</table></div>`:`<p class="okc mt-3">Koi spelling galti nahi mili. Script jaisi thi waisi hi rahi.</p>`;
+  o+=`</section><section class="${card}"><p class="font-black text-[#1E9BF0]">📋 COVERAGE</p><h2 class="mt-1 text-2xl font-extrabold">Script Coverage Table</h2><p class="mt-2 text-sm font-bold text-[#5D4E3F]">${tool.value} • ${st.len}s clips • max ${max} words/clip • ${CL.length} clips = ${total}s${want?(total>=want?' <span class="okc">(aapke '+want+'s ke liye poori)</span>':' <span class="badc">(aapko '+want+'s chahiye, clips kam hain)</span>'):''}</p><div class="scrollx mt-4"><table class="tbl"><tr><th>Clip</th><th>Script ka part</th><th>Kaun</th><th>Words</th></tr>`;
+  CL.forEach((c,i)=>{o+=`<tr><td>${i+1}</td><td>${esc(c.u.map(u=>u.text).join(' '))}</td><td>${esc([...new Set(c.u.map(u=>u.who))].join(', '))}</td><td>${c.w}</td></tr>`});
+  o+=`</table></div><p class="mt-3 ${cw===tw?'okc':'badc'}">Final check: script ${tw} words, clips mein ${cw} words ${cw===tw?'✔ barabar':'✘ farak hai'}.</p></section>`;
+  o+=`<section class="${card}"><p class="font-black text-[#FF6B2B]">🔒 LOCKED</p><h2 class="mt-1 text-2xl font-extrabold">Character Bible</h2><p class="mt-1 text-sm font-bold text-[#6F6153]">Edit kar sakte ho. Har clip mein yahi paste hoti hai.</p><textarea id="bible" rows="5" class="field mt-4">${esc(CTX.bible)}</textarea></section>`;
+  o+=`<div class="mt-6 flex flex-wrap items-center gap-3"><button id="all" class="${btn} bg-[#19B46A] text-white">📋 Saare clips copy</button><button id="dl" class="${btn} bg-white">⬇️ .txt download</button></div><div id="clips"></div>`;
+  $('#out').innerHTML=o;
+  const box=$('#clips');
+  CL.forEach((c,i)=>{
+    const d=document.createElement('section');d.className=card;
+    d.innerHTML=`<div class="flex flex-wrap items-center justify-between gap-3"><h3 class="text-2xl font-extrabold">🎞️ Clip ${i+1} of ${CL.length}</h3><span class="rounded-full bg-[#FFC93C] px-3 py-1 text-xs font-black">${st.len}s • ${moodFor(c)}</span></div><div class="mt-4 grid gap-5 md:grid-cols-2"><div><label class="mb-2 flex items-center gap-2 font-black">🎬 Scene / Visual <span class="text-xs text-[#6F6153]">(khali = auto)</span></label><textarea rows="3" class="field hn">${esc(c.hint.join('; '))}</textarea></div><div><label class="mb-2 flex items-center gap-2 font-black">💥 Popup text <span class="text-xs text-[#6F6153]">(khali = auto)</span></label><input class="field pp"></div></div><div class="pre"></div><div class="mt-3 flex flex-wrap gap-2"><button class="${btn} bg-[#FF6B2B] text-white cp">📋 Copy prompt</button><button class="${btn} bg-white sv">💾 Save</button></div><div class="op mt-3 flex flex-wrap gap-2"></div><p class="mt-2 text-xs font-bold text-[#6F6153]">Video is website me nahi banta. Button dabane par prompt copy hoga aur tool khulega; wahan paste karke Generate dabao.</p>`;
+    box.appendChild(d);
+    const pre=d.querySelector('.pre'),hn=d.querySelector('.hn'),pp=d.querySelector('.pp');
+    const draw=()=>{c.hintTxt=hn.value.trim()||undefined;c.popTxt=pp.value.trim()||undefined;pre.textContent=clipPrompt(c,i,CL.length,CTX)};
+    hn.oninput=pp.oninput=draw;draw();
+    d.querySelector('.cp').onclick=e=>copy(pre.textContent,e.target);
+    d.querySelector('.sv').onclick=e=>{SAVED.push({title:`Clip ${i+1}: ${c.u[0].text.slice(0,40)}…`,text:pre.textContent});savedUI();e.target.textContent='Saved ✔'};
+  });
+  fillOpen();
+  $('#bible').oninput=e=>{CTX.bible=e.target.value;box.querySelectorAll('.pre').forEach((p,i)=>p.textContent=clipPrompt(CL[i],i,CL.length,CTX))};
+  const allTxt=()=>[...box.querySelectorAll('.pre')].map(p=>p.textContent).join('\n\n==========\n\n');
+  $('#all').onclick=e=>copy(allTxt(),e.target);
+  $('#dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([allTxt()],{type:'text/plain;charset=utf-8'}));a.download='cartoon_prompts.txt';a.click()};
+  $('#out').scrollIntoView({behavior:'smooth'});
+};
+
+
+// ---------- AI Story Studio (Gemini via secure Vercel API) ----------
+(()=>{
+ const $id=id=>document.getElementById(id);
+ const generate=$id('aiStoryGenerate'), cont=$id('aiStoryContinue'), status=$id('aiStoryStatus');
+ if(!generate || !status) return;
+ let lastStory='';
+ async function requestStory(mode){
+   const idea=$id('aiStoryIdea').value.trim();
+   if(mode==='continue' && !lastStory.trim()){status.textContent='Pehle ek kahani banayein.';return;}
+   const payload={mode, mood:$id('aiStoryMood').value, language:$id('aiStoryLang').value,
+     durationSeconds:Number($id('aiStoryLength').value), characters:$id('aiStoryChars').value.trim(),
+     idea, previousStory:mode==='continue'?lastStory:''};
+   generate.disabled=true;cont.disabled=true;
+   status.textContent=mode==='continue'?'Kahani aage likhi ja rahi hai…':'AI aapki nayi kahani likh raha hai…';
+   try{
+     const res=await fetch('/api/generate-story',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+     const data=await res.json().catch(()=>({}));
+     if(!res.ok) throw new Error(data.error||'Kahani nahi ban saki. API setup check karein.');
+     lastStory=String(data.story||'').trim();
+     if(!lastStory) throw new Error('AI se khali jawab mila. Dobara koshish karein.');
+     $id('aiStoryOutput').value=lastStory;$id('aiStoryResult').hidden=false;
+     cont.disabled=false;status.textContent='Kahani taiyaar hai! Aap edit kar sakte hain, phir Prompt Builder mein bhejein.';
+   }catch(err){status.textContent='Error: '+err.message;}
+   finally{generate.disabled=false; if(lastStory)cont.disabled=false;}
+ }
+ generate.addEventListener('click',()=>requestStory('generate'));
+ cont.addEventListener('click',()=>{lastStory=$id('aiStoryOutput').value.trim();requestStory('continue')});
+ $id('aiStoryOutput').addEventListener('input',e=>{lastStory=e.target.value});
+ $id('aiStoryUse').addEventListener('click',()=>{
+   const story=$id('aiStoryOutput').value.trim(); if(!story){status.textContent='Pehle kahani banayein.';return;}
+   const script=$id('script'); if(!script){status.textContent='Purana Script box nahi mila.';return;}
+   script.value=story;script.dispatchEvent(new Event('input',{bubbles:true}));
+   status.textContent='Kahani purane Script box mein daal di gayi. Ab neeche Prompts Banao dabayein.';
+   script.scrollIntoView({behavior:'smooth',block:'center'});
+ });
+ $id('aiStoryCopy').addEventListener('click',async()=>{
+   const text=$id('aiStoryOutput').value;
+   try{await navigator.clipboard.writeText(text);status.textContent='Kahani copy ho gayi ✔';}
+   catch{ $id('aiStoryOutput').select();status.textContent='Text select kar diya hai — Copy karein.'; }
+ });
+})();
+
+</script></body></html>
